@@ -24,4 +24,6 @@ This page documents known issues and behavioral changes when working with 5ch-st
 
 - Assumptions About dat Format  
   Some plugins assume a fixed number of fields per line in `.dat` files. Variations in 5ch formats can break parsing logic.
+- [[PukiWiki-8.3-Explicit-Args|PukiWiki 8.3: 明示的な引数処理について]]
+
 
