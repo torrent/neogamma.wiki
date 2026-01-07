@@ -29,5 +29,15 @@ This page documents known issues and behavioral changes when working with 5ch-st
 
 - [[PukiWiki-8.3-Encoding-Fix|PukiWiki 8.3: Encoding Behavior and Fixes]]
 
+## Project Status
+
+This repository is currently being restored and maintained for archival and technical verification purposes.  
+Recent efforts include:
+
+- Compatibility testing with PukiWiki 8.3
+- Character encoding validation (CP932 → UTF-8)
+- Plugin behavior analysis and fixes
+
+
 
 
